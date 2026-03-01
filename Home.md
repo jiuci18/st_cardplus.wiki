@@ -1,5 +1,9 @@
 ## 欢迎来到 St_cardPlus wiki
 
+> [!IMPORTANT]
+> 本 Wiki 正在构建中（WIP），内容会持续更新与调整。  
+> GitHub Wiki: https://github.com/awaae001/st_cardplus/wiki
+
 本 Wikis 致力于帮助所有能找到这里的人解决本程序使用的一些问题
 
 <img alt="hello" src="https://github.com/user-attachments/assets/8f2eedaa-cc6e-4461-b815-7ec1aed7ab1a" />
@@ -11,6 +15,6 @@ st_cardplus 是一个面向 SillyTavern 创作场景 的角色内容桌面工作
 
 👉 怎么安装
 
-👉 怎么使用
+👉 [[怎么使用]]
 
 👉 怎么开发
