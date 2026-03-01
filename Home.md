@@ -2,7 +2,7 @@
 
 本 Wikis 致力于帮助所有能找到这里的人解决本程序使用的一些问题
 
-<img width="2325" height="1205" alt="hello" src="https://github.com/user-attachments/assets/8f2eedaa-cc6e-4461-b815-7ec1aed7ab1a" />
+<img alt="hello" src="https://github.com/user-attachments/assets/8f2eedaa-cc6e-4461-b815-7ec1aed7ab1a" />
 
 st_cardplus 是一个面向 SillyTavern 创作场景 的角色内容桌面工作台，基于 Tauri 2 + Vue 3 + TypeScript + Vite 构建。项目聚焦“高效创作、结构化编辑、可视化管理”，提
 供角色卡编辑、世界书管理、正则辅助、EJS 模板生成与工具箱能力，帮助创作者在不依赖 SillyTavern 主程序的情况下完成从设定整理到内容输出的全流程。
